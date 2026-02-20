@@ -1,0 +1,2 @@
+# calculator
+A basic calculator build using HTML, CSS and JAVASCRIPT
